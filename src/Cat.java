@@ -32,7 +32,6 @@ public class Cat {
             fieldId.set(animal, 77777L);
 
             Field fieldName = clazz.getField("name");
-            fieldName.setAccessible(true);
             fieldName.set(animal, "Barsik");
 
             Field fieldColor = clazz.getDeclaredField("color");
